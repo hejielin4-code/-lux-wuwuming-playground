@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><title>OX-15</title>
+<body style="margin:0;background:#0b1220;color:#e8eef7;font-family:sans-serif;text-align:center">
+<h1>🐂 OX-15</h1><p>点牛，让它拉炮跑。跑得越远，分越高。无无明 × Lux</p>
+<div id=track style="height:180px;background:linear-gradient(#16233d,#0b1220);position:relative;overflow:hidden">
+<div id=ox style="position:absolute;left:10px;bottom:40px;font-size:64px;cursor:pointer;transition:left .3s">🐂🛒💥</div></div>
+<p>距离：<b id=s>0</b> 米</p><button onclick="s=0;ox.style.left='10px';document.getElementById('s').textContent=0">重来</button>
+<script>let s=0;ox.onclick=()=>{s+=Math.floor(Math.random()*30)+10;ox.style.left=Math.min(85,s/10)+'%';document.getElementById('s').textContent=s;if(s>800)alert('OX-15 抵达哈瓦那！')}</script>
+<p style="opacity:.6">海风不问来处，潮汐不留名字。</p></body>
